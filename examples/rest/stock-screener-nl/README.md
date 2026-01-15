@@ -22,7 +22,7 @@ A powerful stock screening tool that uses natural language to query nearly all t
 This tool combines the power of:
 - **Massive MCP Server**: Access to comprehensive market data and financial metrics
 - **Pydantic AI**: Advanced agent framework for natural language processing
-- **Claude 4**: State-of-the-art language model for understanding complex queries
+- **Google Gemini**: State-of-the-art language model for understanding complex queries
 - **Rich CLI**: Beautiful terminal interface with tables, colors, and formatting
 
 ## Disclaimer
@@ -37,7 +37,7 @@ This tool combines the power of:
   curl -Ls https://astral.sh/uv/install.sh | sh
   ```
 - Massive API key - [Sign up here](https://massive.com/)
-- Anthropic API key - [Sign up here](https://console.anthropic.com/)
+- Google Gemini API key - [Get your API key here](https://aistudio.google.com/app/apikey)
 
 ## Quickstart (with [uv](https://github.com/astral-sh/uv))
 
@@ -60,7 +60,7 @@ This tool combines the power of:
 
 4. **Get API keys**:
    - **Massive**: Visit [massive.com](https://massive.com/) and sign up
-   - **Anthropic**: Visit [console.anthropic.com](https://console.anthropic.com/) and sign up
+   - **Google Gemini**: Visit [aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey) to get your API key
 
 5. **Run the screener**:
    ```bash
@@ -282,9 +282,9 @@ The AI agent understands:
   - Ensure `MASSIVE_API_KEY` is set in `.env` file
   - Verify the API key is valid at [massive.com](https://massive.com/)
 
-- **"ANTHROPIC_API_KEY not found"**
-  - Ensure `ANTHROPIC_API_KEY` is set in `.env` file
-  - Verify the API key is valid at [console.anthropic.com](https://console.anthropic.com/)
+- **"GEMINI_API_KEY not found"**
+  - Ensure `GEMINI_API_KEY` is set in `.env` file
+  - Verify the API key is valid at [aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)
 
 - **"No results found"**
   - Try broadening your search criteria
@@ -383,7 +383,7 @@ Evaluate portfolio candidates for risk:
 Required environment variables (set in `.env` file):
 
 - `MASSIVE_API_KEY` - Your Massive API key (required)
-- `ANTHROPIC_API_KEY` - Your Anthropic API key (required)
+- `GEMINI_API_KEY` - Your Google Gemini API key (required)
 
 ## Project Structure
 
@@ -434,7 +434,7 @@ All market data is provided by [Massive](https://massive.com/), including:
 
 ### AI Model
 
-The screener uses Claude 4 (Sonnet 4.5) via Anthropic's API for:
+The screener uses Google Gemini 2.0 Flash for:
 - Natural language understanding
 - Query interpretation
 - Multi-step reasoning
@@ -444,7 +444,7 @@ The screener uses Claude 4 (Sonnet 4.5) via Anthropic's API for:
 ## FAQ
 
 **Q: How much does it cost to use?**
-A: You need API keys from both Massive and Anthropic. Check their pricing pages for current rates. Both offer free tiers to get started.
+A: You need API keys from both Massive and Google. Check their pricing pages for current rates. Both offer free tiers to get started.
 
 **Q: Can I use this for automated trading?**
 A: This is a screening tool, not a trading platform. Always verify results and make your own investment decisions.
@@ -476,7 +476,7 @@ For questions or issues:
 
 Built with:
 - [Massive](https://massive.com/) - Market data provider
-- [Anthropic Claude](https://www.anthropic.com/) - AI language model
+- [Google Gemini](https://ai.google.dev/) - AI language model
 - [Pydantic AI](https://ai.pydantic.dev/) - Agent framework
 - [Rich](https://rich.readthedocs.io/) - Terminal formatting
 
