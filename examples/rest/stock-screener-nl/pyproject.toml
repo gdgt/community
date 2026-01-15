@@ -1,0 +1,20 @@
+[project]
+name = "stock-screener-nl"
+version = "1.0.0"
+description = "Natural language stock screener using Massive MCP server and Pydantic AI. Query nearly all tickers across 5,000+ fields using plain English."
+authors = [{ name = "Massive", email = "support@massive.com" }]
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic-ai",
+    "python-dotenv",
+    "rich"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
