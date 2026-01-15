@@ -182,7 +182,7 @@ async def interactive_mode():
         
         # Create the agent with comprehensive system prompt
         agent = Agent(
-            model="anthropic:claude-sonnet-4-5-20250929",
+            model="gemini-2.0-flash-exp",
             mcp_servers=[server],
             system_prompt=(
                 "You are an expert stock market analyst and quantitative researcher with deep knowledge of "
@@ -317,7 +317,7 @@ async def single_query_mode(query: str, output_file: str = None):
         server = create_massive_mcp_server()
         
         agent = Agent(
-            model="anthropic:claude-sonnet-4-5-20250929",
+            model="gemini-2.0-flash-exp",
             mcp_servers=[server],
             system_prompt=(
                 "You are an expert stock market analyst. Provide clear, actionable screening results. "
@@ -396,10 +396,10 @@ Examples:
         console.print("  export MASSIVE_API_KEY=your_api_key_here")
         sys.exit(1)
     
-    if not os.getenv("ANTHROPIC_API_KEY"):
-        console.print("[bold red]Error:[/bold red] ANTHROPIC_API_KEY not found in environment")
+    if not os.getenv("GEMINI_API_KEY"):
+        console.print("[bold red]Error:[/bold red] GEMINI_API_KEY not found in environment")
         console.print("Please set it in a .env file or export it:")
-        console.print("  export ANTHROPIC_API_KEY=your_api_key_here")
+        console.print("  export GEMINI_API_KEY=your_api_key_here")
         sys.exit(1)
     
     # Run in appropriate mode
